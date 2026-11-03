@@ -19,12 +19,15 @@
   box-sizing: border-box;
 }
 
+/* Tema escuro como padrão: evita "flash" branco antes do JS aplicar o tema salvo */
 body {
   font-family: 'Segoe UI', system-ui, sans-serif;
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
   transition: background 0.3s ease;
 }
 
@@ -36,6 +39,13 @@ body.dark-mode {
 body.light-mode {
   background-color: var(--bg-light);
   color: var(--text-light);
+}
+
+/* Acessibilidade: indicador de foco visível para navegação por teclado */
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .container {
@@ -119,14 +129,14 @@ button {
   background-color: var(--btn-hover-light);
 }
 
-button[onclick*="calculate"] {
-  background-color: var(--accent) !important;
-  color: white !important;
+.botoes .btn-equals {
+  background-color: var(--accent);
+  color: white;
   grid-column: span 2;
 }
 
-button[onclick*="calculate"]:hover {
-  background-color: var(--accent-hover) !important;
+.botoes .btn-equals:hover {
+  background-color: var(--accent-hover);
 }
 
 #mode-toggle {
@@ -144,11 +154,23 @@ button[onclick*="calculate"]:hover {
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
+/* Exibe o ícone do modo para o qual é possível alternar */
+.icone-lua {
+  display: none;
+}
+
+body.light-mode .icone-lua {
+  display: block;
+}
+
+body.light-mode .icone-sol {
+  display: none;
+}
+
 @media (max-width: 350px) {
   .container {
     padding: 1rem; /* 16px */
   }
-
 
   button {
     padding: 0.75rem 0.25rem; /* 12px 4px */
