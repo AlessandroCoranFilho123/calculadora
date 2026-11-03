@@ -1,6 +1,6 @@
 # 🧮 Calculadora
 
-**Calculadora funcional com alternância de temas** - Site desenvolvido para oferecer uma ferramenta de cálculos rápidos com lógica matemática precisa, feedback visual e suporte total a dispositivos móveis.
+**Calculadora web funcional com alternância de temas** – Ferramenta de cálculos rápidos com avaliador de expressões próprio (sem `eval`), feedback visual e suporte a dispositivos móveis.
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -9,24 +9,51 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </div>
 
-## Link para o site
-Hospedado gratuitamente pelo Vercel, acesse pelo link que fica ao lado dos arquivos ou clicando abaixo:
+## 🔗 Acessar o site
+
+Hospedado gratuitamente na Vercel:
 
 <div align="center">
 
-[![Deployed on Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://calculadora-ten-gules.vercel.app/)
+**[calculadora-ten-gules.vercel.app](https://calculadora-ten-gules.vercel.app/)**
+
 </div>
 
-## Captura de tela
+## 📸 Capturas de tela
 
 <div align="center">
-  <p>Screenshots representativos do projeto em modo claro e escuro.</p>
-  <img src="/imagens/modo-claro.webp" alt="Modo Claro" width="100%"/>
-  <img src="/imagens/modo-escuro.webp" alt="Modo Escuro" width="100%"/>
+  <p>Representação do projeto em modo claro e escuro.</p>
+  <img src="/imagens/modo-claro.webp" alt="Calculadora em modo claro" width="100%" />
+  <img src="/imagens/modo-escuro.webp" alt="Calculadora em modo escuro" width="100%" />
 </div>
 
-## Funcionalidades
-- **Design Responsivo** – Interface adaptável para Desktop, Tablets e Celulares.
-- **Modo Dark/Light** – Alternância de tema suave com persistência visual.
-- **Entrada via Teclado** – Filtro de caracteres para garantir que apenas números e operadores sejam inseridos.
-- **UI Moderna** – Uso de variáveis CSS e unidades escaláveis (REM/EM) para acessibilidade.
+## ✨ Funcionalidades
+
+- **Operações básicas** – adição, subtração, multiplicação e divisão com prioridade matemática correta
+- **Avaliador próprio** – parser de expressões dedicado (sem `eval`), com tratamento de erros, vírgula decimal e divisão por zero
+- **Entrada via teclado** – digitação filtrada no visor, `Enter` calcula e `Esc` limpa
+- **Modo Dark/Light** – alternância de tema com persistência via `localStorage`
+- **Design responsivo** – interface adaptável para desktop, tablets e celulares
+- **UI consistente** – variáveis CSS, unidades escaláveis (REM) e ícones SVG
+
+## 🛠️ Tecnologias
+
+- HTML5
+- CSS3 (variáveis customizadas, Grid)
+- JavaScript (parser de expressões, `localStorage`, delegação de eventos)
+
+## ▶️ Como executar localmente
+
+O site é estático e não depende de build. Basta abrir o `index.html` no navegador ou servir a pasta raiz do projeto (recomendado, pois os caminhos são absolutos):
+
+```bash
+# na raiz do projeto
+python -m http.server 8080
+# depois acesse http://localhost:8080
+```
+
+## 💡 Como utilizar
+
+1. Clique nos botões ou digite direto no visor (apenas números e operadores são aceitos).
+2. Pressione `=` ou `Enter` para calcular.
+3. Use `DEL`/`Backspace` para apagar o último caractere e `C`/`Esc` para limpar tudo.
