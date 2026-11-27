@@ -21,7 +21,7 @@
 
 /* Tema escuro como padrão: evita "flash" branco antes do JS aplicar o tema salvo */
 body {
-  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -75,6 +75,8 @@ h1 {
 #display {
   width: 100%;
   padding: 1rem; /* 16px */
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
   font-size: 2rem; /* 32px */
   text-align: right;
   margin-bottom: 1.25rem; /* 20px */
@@ -82,7 +84,6 @@ h1 {
   border: 2px solid transparent;
   background-color: rgba(0, 0, 0, 0.05);
   color: inherit;
-  outline: none;
 }
 
 .dark-mode #display {
@@ -104,11 +105,12 @@ h1 {
 button {
   padding: 1rem 0.5rem; /* 16px 8px */
   font-size: 1.25rem; /* 20px */
+  font-variant-numeric: tabular-nums;
   border-radius: 0.5rem; /* 8px */
   border: none;
   cursor: pointer;
   font-weight: 500;
-  transition: all 0.2s ease;
+  transition: background-color 0.2s ease;
 }
 
 .dark-mode button {
@@ -175,5 +177,15 @@ body.light-mode .icone-sol {
   button {
     padding: 0.75rem 0.25rem; /* 12px 4px */
     font-size: 1.1rem; /* 18px */
+  }
+}
+
+/* Movimento reduzido: desliga transições */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
   }
 }

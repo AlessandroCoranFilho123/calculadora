@@ -138,6 +138,7 @@
     const light = theme === "light";
     body.classList.toggle("light-mode", light);
     body.classList.toggle("dark-mode", !light);
+    document.documentElement.style.colorScheme = light ? "light" : "dark";
     modeToggle.setAttribute("aria-label", light ? "Alternar para modo escuro" : "Alternar para modo claro");
   }
 
