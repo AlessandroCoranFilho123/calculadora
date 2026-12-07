@@ -52,7 +52,7 @@ python -m http.server 8080
 # depois acesse http://localhost:8080
 ```
 
-## 💡 Como utilizar
+## Como utilizar
 
 1. Clique nos botões ou digite direto no visor (apenas números e operadores são aceitos).
 2. Pressione `=` ou `Enter` para calcular.
